@@ -155,10 +155,10 @@ To override any of the built-in layouts, just create the file with same name in
 
 ## Tests
 
-[Imgur](https://i.imgur.com/3bfeAqH.png)
-[Imgur](https://i.imgur.com/qVsVIOt.png)
-[Imgur](https://i.imgur.com/nzOjNxQ.png)
-[Imgur](https://i.imgur.com/PIc2jaf.png)
+![Google Mobile-Friendly Test Results](https://i.imgur.com/3bfeAqH.png)
+![Google Pagespeed Insight Results](https://i.imgur.com/qVsVIOt.png)
+![Pingdom Webspeed Test Results](https://i.imgur.com/nzOjNxQ.png)
+![Gmetrix Website Speed Test Results](https://i.imgur.com/PIc2jaf.png)
 
 ## Links
 
