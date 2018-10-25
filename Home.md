@@ -155,7 +155,10 @@ To override any of the built-in layouts, just create the file with same name in
 
 ## Tests
 
-[Tests](https://imgur.com/a/F5WfYBi)
+[Imgur](https://i.imgur.com/3bfeAqH.png)
+[Imgur](https://i.imgur.com/qVsVIOt.png)
+[Imgur](https://i.imgur.com/nzOjNxQ.png)
+[Imgur](https://i.imgur.com/PIc2jaf.png)
 
 ## Links
 
